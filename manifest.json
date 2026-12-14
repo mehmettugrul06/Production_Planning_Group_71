@@ -1504,13 +1504,19 @@
   },
   "files": {
     "app.R": {
-      "checksum": "a299266c20f70db4b9adbca65b3425cd"
+      "checksum": "8796e4b6983bcefaa3424fb9ad7aa5c8"
     },
     "R/aggregate_core.R": {
       "checksum": "34a9a9a53b10a337c6fac97944f7a7b9"
     },
     "R/aggregate_planning.R": {
       "checksum": "fce096a304497cacf1f0c0a20cff8ddb"
+    },
+    "R/forecasting.R": {
+      "checksum": "90d20648a7cca5042d84c7bc2c94e909"
+    },
+    "R/forecasting_core.R": {
+      "checksum": "cc4110e8d2898f17140092ebe936045c"
     },
     "R/moving_average.R": {
       "checksum": "ae7253a5fe9569e0d37a1507cead16e1"

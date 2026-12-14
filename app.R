@@ -1,14 +1,16 @@
 library(shiny)
+library(readxl)
 
-ui <- navbarPage("Production Planning",
+ui <- navbarPage(
+  "Production Planning",
   tabPanel("Learning Curve", learning_ui("learning")),
-  tabPanel("Moving Average", moving_average_ui("moving_average")),
+  tabPanel("Forecasting", forecasting_ui("forecasting")),
   tabPanel("Aggregate Planning", aggregate_planning_ui("aggregate_planning"))
 )
 
 server <- function(input, output, session) {
   learning_server("learning")
-  moving_average_server("moving_average")
+  forecasting_server("forecasting")
   aggregate_planning_server("aggregate_planning")
 }
 
