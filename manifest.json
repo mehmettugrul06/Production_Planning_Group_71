@@ -1471,6 +1471,42 @@
         "RemoteSha.Version": "3.0.3"
       }
     },
+    "writexl": {
+      "Source": "CRAN",
+      "Repository": "https://cran.rstudio.com",
+      "description": {
+        "Package": "writexl",
+        "Type": "Package",
+        "Title": "Export Data Frames to Excel 'xlsx' Format",
+        "Version": "2.0.1",
+        "Authors@R": "c(\n    person(\"Jeroen\", \"Ooms\", role = \"aut\", comment = c(ORCID = \"0000-0002-4035-0289\")),\n    person(\"Bill\", \"Denney\", ,\"wdenney@humanpredictions.com\", role = c(\"aut\", \"cre\"),\n      comment = c(ORCID=\"0000-0002-5759-428X\")),\n    person(\"John McNamara\", role = \"cph\",\n      comment = \"Author of libxlsxwriter (see AUTHORS and COPYRIGHT files for details)\"))",
+        "Description": "Zero-dependency data frame to xlsx exporter based on 'libxlsxwriter'\n    <https://libxlsxwriter.github.io>. Fast and no Java or Excel required.",
+        "License": "BSD_2_clause + file LICENSE",
+        "Copyright": "Jeroen Ooms. For copyright notices of bundled third-party\ncode (libxlsxwriter and dependencies), see COPYRIGHT.",
+        "Encoding": "UTF-8",
+        "URL": "https://ropensci.r-universe.dev/writexl\nhttps://docs.ropensci.org/writexl/",
+        "BugReports": "https://github.com/ropensci/writexl/issues",
+        "Suggests": "grDevices, graphics, spelling, readxl, nycflights13, testthat\n(>= 3.2.0), xml2, bit64, knitr, rmarkdown",
+        "VignetteBuilder": "knitr",
+        "Language": "en-US",
+        "SystemRequirements": "zlib",
+        "Config/testthat/edition": "3",
+        "Config/roxygen2/version": "8.1.0",
+        "NeedsCompilation": "yes",
+        "Packaged": "2026-08-20 23:16:54 UTC; bill",
+        "Author": "Jeroen Ooms [aut] (ORCID: <https://orcid.org/0000-0002-4035-0289>),\n  Bill Denney [aut, cre] (ORCID: <https://orcid.org/0000-0002-5759-428X>),\n  John McNamara [cph] (Author of libxlsxwriter (see AUTHORS and COPYRIGHT\n    files for details))",
+        "Maintainer": "Bill Denney <wdenney@humanpredictions.com>",
+        "Repository": "CRAN",
+        "Date/Publication": "2026-08-21 13:10:02 UTC",
+        "Built": "R 4.6.2; x86_64-w64-mingw32; 2026-12-10 02:29:17 UTC; windows",
+        "Archs": "x64",
+        "RemoteType": "standard",
+        "RemotePkgRef": "writexl",
+        "RemoteRef": "writexl",
+        "RemoteRepos": "https://cran.rstudio.com",
+        "RemoteSha.Version": "2.0.1"
+      }
+    },
     "xtable": {
       "Source": "CRAN",
       "Repository": "https://cran.rstudio.com",
@@ -1503,8 +1539,11 @@
     }
   },
   "files": {
+    ".RData": {
+      "checksum": "38a43815815218aad85a54e5b1aef65e"
+    },
     "app.R": {
-      "checksum": "8796e4b6983bcefaa3424fb9ad7aa5c8"
+      "checksum": "d20179f93752eff19a021197ce08800c"
     },
     "R/aggregate_core.R": {
       "checksum": "34a9a9a53b10a337c6fac97944f7a7b9"
@@ -1512,11 +1551,26 @@
     "R/aggregate_planning.R": {
       "checksum": "fce096a304497cacf1f0c0a20cff8ddb"
     },
+    "R/facility_core.R": {
+      "checksum": "38858aa904ad1ae48026f5ec663cb7af"
+    },
+    "R/facility_layout.R": {
+      "checksum": "5b4f03aceffd97fd9aea341c4118a5f4"
+    },
+    "R/facility_location.R": {
+      "checksum": "6c6fe90c436fb2a616dcd100a2d2479f"
+    },
     "R/forecasting.R": {
       "checksum": "90d20648a7cca5042d84c7bc2c94e909"
     },
     "R/forecasting_core.R": {
       "checksum": "cc4110e8d2898f17140092ebe936045c"
+    },
+    "R/inventory_core.R": {
+      "checksum": "c964deaa0bfe33407ecf420f26a7d3de"
+    },
+    "R/inventory_planning.R": {
+      "checksum": "f1a949d4340bf231952577ae157a761b"
     },
     "R/moving_average.R": {
       "checksum": "ae7253a5fe9569e0d37a1507cead16e1"
